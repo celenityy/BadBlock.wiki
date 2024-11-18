@@ -1,5 +1,5 @@
-Welcome to Phoenix! Grab yourself a cup of coffee & stay awhile. ☕
+Welcome to BadBlock! Grab yourself a cup of coffee & stay awhile. ☕
 
 ___
 
-## [Notable Domains](https://codeberg.org/celenity/Phoenix/wiki/Notable-Domains)
+## [Notable Domains](https://codeberg.org/celenity/BadBlock/wiki/Notable-Domains)
